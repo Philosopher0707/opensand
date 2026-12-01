@@ -1,3 +1,14 @@
+/** Every external engine the driver registry can resolve, plus the two virtual (non-CLI) engines. */
+export type EngineId =
+  | "claude"
+  | "codex"
+  | "copilot"
+  | "antigravity"
+  | "opencode"
+  | "workbuddy"
+  | "openai-compat"
+  | "custom-acp";
+
 export interface ExternalEngineConfig {
   type: "external";
   engine: "claude" | "codex" | "copilot" | "antigravity" | "opencode" | "workbuddy";
