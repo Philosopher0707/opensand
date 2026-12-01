@@ -14,6 +14,11 @@ packages/coordinator/src/ag-ui-gateway.ts|class RemoteAgUiClient
 packages/coordinator/src/anthropic-client.ts|const ANTHROPIC_KNOWN_MODELS
 packages/coordinator/src/connectors.ts|const CONNECT_APP_MARKER
 packages/coordinator/src/connectors.ts|function parseConnectPrompt
+# Step 3 Brief 3A (2026-12-02): pre-consumer exports; Brief 3B wires drivers/coordinator/ipc-bridge to them.
+packages/coordinator/src/engines/capabilities.ts|const ENGINE_CAPABILITIES
+packages/coordinator/src/engines/registry.ts|class DriverRegistry
+packages/coordinator/src/engines/versions.ts|const ENGINE_VERSIONS
+packages/coordinator/src/engines/versions.ts|function compareEngineVersion
 packages/coordinator/src/errors.ts|function classifyError
 packages/coordinator/src/errors.ts|function formatUserErrorMessage
 packages/coordinator/src/event-projections.ts|function projectMetadata
